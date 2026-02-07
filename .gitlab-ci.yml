@@ -1,0 +1,116 @@
+stages:
+  - dependencies
+  - lint
+  - test
+  - release
+  - build
+  - publish
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip
+
+.python_setup: &python_setup
+  before_script:
+    - python -m pip install --upgrade pip setuptools wheel build
+
+lint:
+  <<: *python_setup
+  stage: lint
+  image: python:3.14.2
+  script:
+    - pip install ruff
+    - ruff check .
+    - ruff format --check .
+  only:
+    - branches
+    - merge_requests
+
+# Test stage - runs pytest
+test:
+  <<: *python_setup
+  stage: test
+  image: python:3.14.2
+  script:
+    - pip install -e ".[dev]"
+    - pytest tests/utils/*Test.py --maxfail=1 --disable-warnings -q
+  only:
+    - branches
+    - merge_requests
+
+# Actually bump version and create tag (manual trigger for safety)
+release:
+  stage: release
+  image: python:3.14.2
+  only:
+    - main
+  when: manual
+  before_script:
+    - pip install --upgrade pip
+    - pip install python-semantic-release
+    - git config user.name "gitlab-ci"
+    - git config user.email "ci@gitlab.com"
+    - git remote set-url origin "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+  script:
+    - echo "=== Current version ==="
+    - semantic-release version --print-tag
+    - echo "=== Bumping version based on commits ==="
+    - semantic-release version
+    - echo "=== Creating changelog ==="
+    - semantic-release changelog
+  after_script:
+    - echo "Version bump complete! Tag created and pushed."
+
+# Build the package (runs after release or on tags)
+build:
+  <<: *python_setup
+  stage: build
+  image: python:3.14.2
+  script:
+    - pip install -e .
+    - python -m build
+  artifacts:
+    paths:
+      - dist/*.whl
+      - dist/*.tar.gz
+    expire_in: 1 week
+  only:
+    - tags
+    - main
+
+# Publish to GitLab Package Registry (automatic on tags)
+publish:
+  <<: *python_setup
+  stage: publish
+  image: python:3.14.2
+  script:
+    - pip install --upgrade twine
+    - |
+      cat > ~/.pypirc << EOF
+      [distutils]
+      index-servers = gitlab
+      
+      [gitlab]
+      repository = https://gitlab.com/api/v4/projects/${CI_PROJECT_ID}/packages/pypi
+      username = gitlab-ci-token
+      password = ${CI_JOB_TOKEN}
+      EOF
+    - twine upload --repository gitlab dist/* --verbose
+  dependencies:
+    - build
+  only:
+    - tags  # !!!! Only publish when there's a new tag (created by semantic-release)
+
+renovate:
+  image: renovate/renovate:latest
+  variables:
+    RENOVATE_PLATFORM: gitlab
+    RENOVATE_ENDPOINT: https://gitlab.com/api/v4  # or your self-hosted URL
+    LOG_LEVEL: debug
+  script:
+    - renovate --token=$RENOVATE_TOKEN $CI_PROJECT_PATH
+  only:
+    - schedules

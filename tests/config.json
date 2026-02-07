@@ -1,0 +1,10 @@
+{
+  "dataset": {
+    "bq_url": "project-test.nostr_dataset.stalked",
+    "bq_schema": "tests/bq_schema.yaml"
+  },
+  "logging": {
+    "level": "DEBUG",
+    "file": "logs/app.log"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": {
+    "bq_url": "photo-portfolio-425109.nostr_dataset.nostr_datalake_sampled_v13-test",
+    "bq_schema": "bq_schema.yaml"
+  },
+  "logging": {
+    "level": "DEBUG",
+    "file": "logs/app.log"
+  }
+}

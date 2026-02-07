@@ -1,0 +1,136 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datalake_importer"
+version = "1.0.0"
+description = "Private data analysis tools used in notebooks"
+license = {file = "LICENSE"}
+readme = {content-type = "text/markdown", text = """
+# Datalake Importer
+
+Private data analysis tools for working with BigQuery and other data sources.
+
+## Features
+- BigQuery integration
+- Nostr protocol support
+- WebSocket connections
+- Data analysis with pandas, polars, and numpy
+
+## Installation
+```bash
+# Install core dependencies only
+pip install datalake_importer
+
+# Install with dev tools (testing, linting)
+pip install datalake_importer[dev]
+
+# Install with notebook environment
+pip install datalake_importer[notebook]
+
+# Install everything
+pip install datalake_importer[all]
+```
+
+## Development Setup
+```bash
+# Install in editable mode with dev dependencies
+pip install -e ".[dev]"
+
+# Set up pre-commit hooks
+pre-commit install
+```
+
+## Usage
+```python
+from datalake_importer import your_module
+```
+"""}
+authors = [
+    {name = "Stela Leon"}
+]
+requires-python = ">=3.12.3"
+
+# Core dependencies - minimal set needed for the package to work
+dependencies = [
+    "google-cloud-bigquery>=3.35.1",
+    "requests>=2.32.4",
+    "nostr>=0.0.2",
+    "websockets>=15.0.1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.2",
+    "polars>=1.33.1",
+    "plotly>=6.3.0",
+    "pydantic>=2.12.0",
+    "PyYAML>=6.0.2",
+    "pycparser>=2.22",
+    "cffi>=1.17.1",
+    "pydantic>=2.12.0",
+    "pydantic-settings>=2.0.0"
+]
+
+[project.optional-dependencies]
+# Development tools: testing, linting, formatting
+dev = [
+    "pytest>=8.4.2",
+    "pre-commit>=3.0.0",
+    "ruff>=0.8.0",
+]
+
+# Notebook environment: Jupyter and visualization
+notebook = [
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.4.7",
+    "notebook>=7.4.5",
+    "ipython>=9.5.0",
+    "ipykernel>=6.30.1",
+    "matplotlib>=3.10.6",
+    "seaborn>=0.13.2",
+]
+
+# Everything: dev + notebook + all notebook dependencies
+all = [
+    "datalake_importer[dev]",
+    "datalake_importer[notebook]",
+]
+
+[project.urls]
+Homepage = "https://gitlab.com/StelaLeon/datalakeimporter/-/blob/main/README.md"
+Repository = "https://gitlab.com/StelaLeon/datalakeimporter"
+License = "https://gitlab.com/StelaLeon/datalakeimporter/-/blob/main/LICENSE"
+"Hippocratic License" = "https://firstdonoharm.dev/version/3/0/license.html"
+
+[tool.setuptools]
+packages = {find = {}}
+
+[tool.ruff]
+extend-exclude = ["notebooks", "*.ipynb", "app.py"]
+line-length = 150
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "UP",  # pyupgrade
+]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.semantic_release]
+version_toml = ["pyproject.toml:project.version"]
+branch = "main"
+upload_to_pypi = false
+upload_to_release = true
+build_command = "pip install build && python -m build"
+commit_message = "chore(release): {version}"
+
+[tool.semantic_release.remote]
+type = "gitlab"

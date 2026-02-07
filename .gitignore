@@ -1,0 +1,13 @@
+.idea/
+faust-env/
+datalake_importer/reader/__pycache__/*
+*.pyc
+z-dumps-and-docs/
+datalake_importer/app.py
+datalake_importer/profiles.csv
+DataLakeImporter.iml
+datalake_importer.egg-info/
+dist/
+notebooks/
+test_env/
+datalake/

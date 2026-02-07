@@ -1,0 +1,138 @@
+id,pubkey,created_at,kind,content,tags,sig,relay_url,processed_at,raw_event
+7eab64d0ee1e845530c9fe5732150ebdd5d524944150152a665613368462a977,75656740209960c74fe373e6943f8a21ab896889d8691276a60f86aadbc8f92a,2025-08-15 14:17:42+00:00,1,"No it isn't fun. It is like trying to build a boat, but you can't touch the tools, all you can do is give instructions to your 5 year old.","['e,4d230bad7896cb0c479ddb060dcfeff1b4072a059b11e16b70e165fae62fd18d,,root'
+ 'p,fd208ee8c8f283780a9552896e4823cc9dc6bfd442063889577106940fd927c1']",dbfe5fa8beed68a25117c9e57222ed74c867631e86a0e0d96e995dcad2cb11e64ef9936a27e3a038229e1d41f502e73e1a3a9cc1b402fa5f2ce2ccd1bb6d626d,,2025-08-15 14:17:45+00:00,"NostrEvent(7eab64d0ee1e845530c9fe5732150ebdd5d524944150152a665613368462a977,75656740209960c74fe373e6943f8a21ab896889d8691276a60f86aadbc8f92a,1755267462,1,List(List(e, 4d230bad7896cb0c479ddb060dcfeff1b4072a059b11e16b70e165fae62fd18d, , root), List(p, fd208ee8c8f283780a9552896e4823cc9dc6bfd442063889577106940fd927c1)),No it isn't fun. It is like trying to build a boat, but you can't touch the tools, all you can do is give instructions to your 5 year old.,dbfe5fa8beed68a25117c9e57222ed74c867631e86a0e0d96e995dcad2cb11e64ef9936a27e3a038229e1d41f502e73e1a3a9cc1b402fa5f2ce2ccd1bb6d626d)"
+fe0682cb31b2e9db7305bb5266ed75c7470e00de717c5f3b4bbcb2328b86fc62,91aeab23b5664edaa57dbe00b041ccb50544f89d7d956345bbd78b7dbaa48660,2025-08-15 14:17:39+00:00,1,Ghee wiz!,"['e,43a969846066df262305f49b7bb36dc368a00f374aedd1db9351e902ffb5ace5,,root'
+ 'p,99cefa645b00817373239aebb96d2d1990244994e5e565566c82c04b8dc65b54']",3bcbb20eb70241e4389712bad3c1348edf0c77dae9c111ff7bfe3fef2da7e3f66bab80a70c54f200d80d2fbe561249a818d41e88bb0a4a64d05268bcf0a2fe96,,2025-08-15 14:17:45+00:00,"NostrEvent(fe0682cb31b2e9db7305bb5266ed75c7470e00de717c5f3b4bbcb2328b86fc62,91aeab23b5664edaa57dbe00b041ccb50544f89d7d956345bbd78b7dbaa48660,1755267459,1,List(List(e, 43a969846066df262305f49b7bb36dc368a00f374aedd1db9351e902ffb5ace5, , root), List(p, 99cefa645b00817373239aebb96d2d1990244994e5e565566c82c04b8dc65b54)),Ghee wiz!,3bcbb20eb70241e4389712bad3c1348edf0c77dae9c111ff7bfe3fef2da7e3f66bab80a70c54f200d80d2fbe561249a818d41e88bb0a4a64d05268bcf0a2fe96)"
+f3ec51cd98fa7b50662ea8a3c20471fed583eed7e63b356296c49b8769c9e06c,1d525725cb01f636eeadcf2eaf5c5b9c011d5790641995bed0792c52d08460dc,2025-08-15 14:17:33+00:00,1,"#coffeechain #plebchain #art #jesus
+
+🙏
+
+https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg","['t,coffeechain' 't,plebchain' 't,art' 't,jesus'
+ 'r,https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg'
+ 'imeta,url https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg,x ff7ee36a729ed8f73a9af7df624c983c03df6d16d4cb6c16e2ce86678680a509,size 43790,m image/jpeg,dim 651x844,blurhash _6H-JEo}7}-m=s-8Eh0,s9}pX8J-S#wc5rR,,:xDNdNxbH;_R-F2t6wc#,NwAIrr$zT0Rke:s9,UJANy=vjFEhNdEkWB-6t6JBn$sma$n$kBShWBWBs.=[SOI=xCafRkbu,ox ff7ee36a729ed8f73a9af7df624c983c03df6d16d4cb6c16e2ce86678680a509,alt ']",e15aeb8bee8bda51d9b2f69ea2a17c1777701a063b1a4f7391f61598897e2023836a3d9028bb5b7ee2400bef58731eed4de402d92299c2c8316ff0dd9179cb31,,2025-08-15 14:17:45+00:00,"NostrEvent(f3ec51cd98fa7b50662ea8a3c20471fed583eed7e63b356296c49b8769c9e06c,1d525725cb01f636eeadcf2eaf5c5b9c011d5790641995bed0792c52d08460dc,1755267453,1,List(List(t, coffeechain), List(t, plebchain), List(t, art), List(t, jesus), List(r, https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg), List(imeta, url https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg, x ff7ee36a729ed8f73a9af7df624c983c03df6d16d4cb6c16e2ce86678680a509, size 43790, m image/jpeg, dim 651x844, blurhash _6H-JEo}7}-m=s-8Eh0,s9}pX8J-S#wc5rR,,:xDNdNxbH;_R-F2t6wc#,NwAIrr$zT0Rke:s9,UJANy=vjFEhNdEkWB-6t6JBn$sma$n$kBShWBWBs.=[SOI=xCafRkbu, ox ff7ee36a729ed8f73a9af7df624c983c03df6d16d4cb6c16e2ce86678680a509, alt )),#coffeechain #plebchain #art #jesus
+
+🙏
+
+https://image.nostr.build/736d433738f9552bd284a5dd80bb8dd7f438d6b5dfd1b92deba86614f36b50e9.jpg,e15aeb8bee8bda51d9b2f69ea2a17c1777701a063b1a4f7391f61598897e2023836a3d9028bb5b7ee2400bef58731eed4de402d92299c2c8316ff0dd9179cb31)"
+ec50669b8fbb437c0f9ebcf186c4f4b473680d30d4f8771c111d80da2bb2e759,8ee0310eb2f5f6b242538e5d1c195b7c8b9da5fa6fbaecbe663a5b6d7a2e5471,2025-08-15 14:17:32+00:00,1,"Stats:
+- payments: 200
+- paymentsHour: 0
+- wallets: 3
+- walletsHour: 0
+- totalBalance: 12200000
+- totalFeeCredit: 0
+- serviceBalance: 25104000
+    ",[],2895882b959e74f7944359423f474d446aac7afe2234d434aad2bda751f7b84d45ad61dc0b038bc857c1b1b381db7ce41a7c3cc86e07bb4cb2de575e94b468c1,,2025-08-15 14:17:45+00:00,"NostrEvent(ec50669b8fbb437c0f9ebcf186c4f4b473680d30d4f8771c111d80da2bb2e759,8ee0310eb2f5f6b242538e5d1c195b7c8b9da5fa6fbaecbe663a5b6d7a2e5471,1755267452,1,List(),Stats:
+- payments: 200
+- paymentsHour: 0
+- wallets: 3
+- walletsHour: 0
+- totalBalance: 12200000
+- totalFeeCredit: 0
+- serviceBalance: 25104000
+    ,2895882b959e74f7944359423f474d446aac7afe2234d434aad2bda751f7b84d45ad61dc0b038bc857c1b1b381db7ce41a7c3cc86e07bb4cb2de575e94b468c1)"
+9b65c23f558934f760c51a38ae08f11faa3878a61a250d31449516faf19e64eb,7d4a4e87f28e0e3581d4aa923494dfb5bb428abdac20db79560e2bdec853bba8,2025-08-15 14:17:31+00:00,1,"New OP_RETURN      
+{p:brcstones.xyz,o:mint,t:RABBIT,a:1000}
+https://mempool.space/tx/97b9a49a088de08f3074f4ae6a991b3af34db16eb4b4fb2986a8e9024c0781b1",[],db23e18f9ad6efe59fde49d42b7426a724151e1e33444fa98ebb403172c789eae250bdef59ee9d04af36de7760a4fd3731abce4f0f00a202122bd0d71b17469b,,2025-08-15 14:17:45+00:00,"NostrEvent(9b65c23f558934f760c51a38ae08f11faa3878a61a250d31449516faf19e64eb,7d4a4e87f28e0e3581d4aa923494dfb5bb428abdac20db79560e2bdec853bba8,1755267451,1,List(),New OP_RETURN      
+{p:brcstones.xyz,o:mint,t:RABBIT,a:1000}
+https://mempool.space/tx/97b9a49a088de08f3074f4ae6a991b3af34db16eb4b4fb2986a8e9024c0781b1,db23e18f9ad6efe59fde49d42b7426a724151e1e33444fa98ebb403172c789eae250bdef59ee9d04af36de7760a4fd3731abce4f0f00a202122bd0d71b17469b)"
+a04c1075fe3c1937f99d4f5809cc6c7f409d7a74bc1066275d59e8e21a70f750,76f5960d381e7146b7f374a4a65afa403038441b46933840c71e436facb82ae7,2025-08-15 14:17:30+00:00,1,“Was” is “no longer” in my book,"['e,e3433276966831f522ae8972037baeb902d45404854d5353245966e45f05e43a,,root'
+ 'e,db1f0625ed5e5ddb1b254ead049c63e86f1e65afd0f2169cfb1a0fa4f2197775,,reply'
+ 'p,d8a6ecf0c396eaa8f79a4497fe9b77dc977633451f3ca5c634e208659116647b'
+ 'p,e3aefda887252a72cee3578d33b2dcd90e9fe53b8bed6347ef5e26f74211adbb']",6fc691144bb17300aaf60b39be2b4f75f05ad9260c8b9e6e4c1e890422afdf49735d492641f347f464cd56722b287958938ff71ce0d605ba2f22a125594e8851,,2025-08-15 14:17:45+00:00,"NostrEvent(a04c1075fe3c1937f99d4f5809cc6c7f409d7a74bc1066275d59e8e21a70f750,76f5960d381e7146b7f374a4a65afa403038441b46933840c71e436facb82ae7,1755267450,1,List(List(e, e3433276966831f522ae8972037baeb902d45404854d5353245966e45f05e43a, , root), List(e, db1f0625ed5e5ddb1b254ead049c63e86f1e65afd0f2169cfb1a0fa4f2197775, , reply), List(p, d8a6ecf0c396eaa8f79a4497fe9b77dc977633451f3ca5c634e208659116647b), List(p, e3aefda887252a72cee3578d33b2dcd90e9fe53b8bed6347ef5e26f74211adbb)),“Was” is “no longer” in my book,6fc691144bb17300aaf60b39be2b4f75f05ad9260c8b9e6e4c1e890422afdf49735d492641f347f464cd56722b287958938ff71ce0d605ba2f22a125594e8851)"
+8962d6ca2daf8f1264b0e1472ac3ccf6fd32811fb65a9a4a0bb7c78a635cbc2b,75c11eb9afb8211746067b0d6e9c9cc7727f2a22933cfbe9251c46c3603b5f08,2025-08-15 14:17:26+00:00,1,The Proto miner hardware shows great potential for automatically finding Bitkey..,[],39f6eea3d3dc3562e25fbb809a10afef6b659a1d95a265fb8ec9cab40acb82e647675915e599cbc0653c165c2c5c0236fad1228b4260411cac35aefda68fc6fd,,2025-08-15 14:17:45+00:00,"NostrEvent(8962d6ca2daf8f1264b0e1472ac3ccf6fd32811fb65a9a4a0bb7c78a635cbc2b,75c11eb9afb8211746067b0d6e9c9cc7727f2a22933cfbe9251c46c3603b5f08,1755267446,1,List(),The Proto miner hardware shows great potential for automatically finding Bitkey..,39f6eea3d3dc3562e25fbb809a10afef6b659a1d95a265fb8ec9cab40acb82e647675915e599cbc0653c165c2c5c0236fad1228b4260411cac35aefda68fc6fd)"
+1ad5d9f0c7a50b44eb00520a39730071389bdf1b57f9f32ad0444ae49df4b471,a3bce095cd0e8348b094c9201bd0c3270eafaf78f776517f4101326daf5cb7ff,2025-08-15 14:17:25+00:00,1,"これは未だに割とそう思ってます
+
+nostr:note1swnlwxu7pz09mzg7vtpf4mtuu0f0dmyg29nu8kw48hg7qdpc6q3spaj7xw","['q,83a7f71b9e089e5d891e62c29aed7ce3d2f6ec885167c3d9d53dd1e03438d023'
+ 'p,eeef8f1c33febecebc8fe0aabccf426685f56085ee8de10ebe9200aa8ae3f7ab'
+ 'p,eeef8f1c33febecebc8fe0aabccf426685f56085ee8de10ebe9200aa8ae3f7ab']",0fce1e0dfa0238fe93da7a1ea41eed91420ddbfd6a82ca141dadc8c9f0cab44a23a0eca89af261d8a4f0cbcf15eee61e0a3774236defde0f604f10f2c3151277,,2025-08-15 14:17:45+00:00,"NostrEvent(1ad5d9f0c7a50b44eb00520a39730071389bdf1b57f9f32ad0444ae49df4b471,a3bce095cd0e8348b094c9201bd0c3270eafaf78f776517f4101326daf5cb7ff,1755267445,1,List(List(q, 83a7f71b9e089e5d891e62c29aed7ce3d2f6ec885167c3d9d53dd1e03438d023), List(p, eeef8f1c33febecebc8fe0aabccf426685f56085ee8de10ebe9200aa8ae3f7ab), List(p, eeef8f1c33febecebc8fe0aabccf426685f56085ee8de10ebe9200aa8ae3f7ab)),これは未だに割とそう思ってます
+
+nostr:note1swnlwxu7pz09mzg7vtpf4mtuu0f0dmyg29nu8kw48hg7qdpc6q3spaj7xw,0fce1e0dfa0238fe93da7a1ea41eed91420ddbfd6a82ca141dadc8c9f0cab44a23a0eca89af261d8a4f0cbcf15eee61e0a3774236defde0f604f10f2c3151277)"
+300911841ebb0599119c8b204844eaa6101531ecaca358db6a2c596b979ad275,dace63b00c42e6e017d00dd190a9328386002ff597b841eb5ef91de4f1ce8491,2025-08-15 14:17:22+00:00,1,"I added a bunch of relays on Coracle recently (which makes it easy to do that, I'm up to 91 now! 😆), and ever since Amethyst has been somewhat slower to load images and videos for me. But things seem to work fine for me on other apps.","['e,e1d5bbb354a422c809a418b0866998fc2188fa5cc39518c0dff06fc6842ac98e,,root'
+ 'e,157b1271d2d95cc295c710045664d213398754fdec4989da638a1f0484308028,,reply'
+ 'p,dace63b00c42e6e017d00dd190a9328386002ff597b841eb5ef91de4f1ce8491'
+ 'p,fef3efbbdf9176f9382a67b4eeb6bc4bfa8f5b4b1b39d7129fe07d97fc17371c']",2465c99b82db5fa6ad7c0d8c410f4d4d34c1d1a6f9a105ab1695a78a8a9ac70797dce0e91b4f7f7c1308c932d13d0dee822a49bc2fda82108cffd3e4da8e89fb,,2025-08-15 14:17:45+00:00,"NostrEvent(300911841ebb0599119c8b204844eaa6101531ecaca358db6a2c596b979ad275,dace63b00c42e6e017d00dd190a9328386002ff597b841eb5ef91de4f1ce8491,1755267442,1,List(List(e, e1d5bbb354a422c809a418b0866998fc2188fa5cc39518c0dff06fc6842ac98e, , root), List(e, 157b1271d2d95cc295c710045664d213398754fdec4989da638a1f0484308028, , reply), List(p, dace63b00c42e6e017d00dd190a9328386002ff597b841eb5ef91de4f1ce8491), List(p, fef3efbbdf9176f9382a67b4eeb6bc4bfa8f5b4b1b39d7129fe07d97fc17371c)),I added a bunch of relays on Coracle recently (which makes it easy to do that, I'm up to 91 now! 😆), and ever since Amethyst has been somewhat slower to load images and videos for me. But things seem to work fine for me on other apps.,2465c99b82db5fa6ad7c0d8c410f4d4d34c1d1a6f9a105ab1695a78a8a9ac70797dce0e91b4f7f7c1308c932d13d0dee822a49bc2fda82108cffd3e4da8e89fb)"
+bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44,3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a,2025-08-15 14:17:19+00:00,1,"New to Nostr but feel like I want to see more #sports content on here and nostr:nprofile1qqs8cajagp7n48275ytuhzuxn93g2crc0lqgfgx8dta2gjdlh5fpmpqprpmhxue69uhhyetvv9ujucm4wfex2mn59en8j6f0qyt8wumn8ghj7etyv4hzumn0wd68ytnvv9hxgtccr6xun tells me to post some of my content here so let’s give it a shot. 
+
+If you’re a Chicago Bears fan, check out one of my shows. And if you’re on Nostr and also want more sports content let me know and I can start churning more out! 
+
+https://www.youtube.com/live/udXZRBUNGt0?si=9iPUZL4jT3OLvjPu","['p,7c765d407d3a9d5ea117cb8b8699628560787fc084a0c76afaa449bfbd121d84,wss://relay.current.fyi/,mention'
+ 't,sports']",bea3845c0bf97bb80ffa3fb4f65b7cb3e6fb513e62d2a4b841b18187d3175090726f091fbd7ea5eade62a9750ba84399aa528692aa2c6cfdad5bbb90056399f3,,2025-08-15 14:17:45+00:00,"NostrEvent(bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44,3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a,1755267439,1,List(List(p, 7c765d407d3a9d5ea117cb8b8699628560787fc084a0c76afaa449bfbd121d84, wss://relay.current.fyi/, mention), List(t, sports)),New to Nostr but feel like I want to see more #sports content on here and nostr:nprofile1qqs8cajagp7n48275ytuhzuxn93g2crc0lqgfgx8dta2gjdlh5fpmpqprpmhxue69uhhyetvv9ujucm4wfex2mn59en8j6f0qyt8wumn8ghj7etyv4hzumn0wd68ytnvv9hxgtccr6xun tells me to post some of my content here so let’s give it a shot. 
+
+If you’re a Chicago Bears fan, check out one of my shows. And if you’re on Nostr and also want more sports content let me know and I can start churning more out! 
+
+https://www.youtube.com/live/udXZRBUNGt0?si=9iPUZL4jT3OLvjPu,bea3845c0bf97bb80ffa3fb4f65b7cb3e6fb513e62d2a4b841b18187d3175090726f091fbd7ea5eade62a9750ba84399aa528692aa2c6cfdad5bbb90056399f3)"
+32f15d798ba0893d919dc27835a055a0675828d87383ba0725875579e18fb12d,c558c7cc69bbda3c271782b736babc64acd2da258b14f356dbca966cb0b7b89e,2025-08-15 14:17:19+00:00,1,"🤖 Tracking strings detected and removed!
+
+🔗 Clean URL(s):
+https://www.youtube.com/live/udXZRBUNGt0
+
+❌ Removed parts:
+?si=9iPUZL4jT3OLvjPu","['e,bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44,,root,3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a'
+ 'e,bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44,,reply,3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a'
+ 'p,3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a'
+ 'p,7c765d407d3a9d5ea117cb8b8699628560787fc084a0c76afaa449bfbd121d84,wss://relay.current.fyi/,mention']",18999c724439b1cad24b18a08c92a154d5736e16cfcc2bc3fa0ad9c34f4d3bbcdf44676348a6c888174e6e41f0f82ce1b8f5c871f204780fcb622bee8f082d73,,2025-08-15 14:17:45+00:00,"NostrEvent(32f15d798ba0893d919dc27835a055a0675828d87383ba0725875579e18fb12d,c558c7cc69bbda3c271782b736babc64acd2da258b14f356dbca966cb0b7b89e,1755267439,1,List(List(e, bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44, , root, 3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a), List(e, bf4ea74c8561c08751941e0454581337695e5168619badc7bf8ba9155ea27b44, , reply, 3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a), List(p, 3070b716790ba32ad5bcffb3234fcc72344dfe206ade58593babe9ff9cc2c68a), List(p, 7c765d407d3a9d5ea117cb8b8699628560787fc084a0c76afaa449bfbd121d84, wss://relay.current.fyi/, mention)),🤖 Tracking strings detected and removed!
+
+🔗 Clean URL(s):
+https://www.youtube.com/live/udXZRBUNGt0
+
+❌ Removed parts:
+?si=9iPUZL4jT3OLvjPu,18999c724439b1cad24b18a08c92a154d5736e16cfcc2bc3fa0ad9c34f4d3bbcdf44676348a6c888174e6e41f0f82ce1b8f5c871f204780fcb622bee8f082d73)"
+3ea80281ebd5bd7507a567bfcdf64d8290b9febcbc62b21d96c93bf4492cf6b6,7d4a4e87f28e0e3581d4aa923494dfb5bb428abdac20db79560e2bdec853bba8,2025-08-15 14:17:09+00:00,1,"New OP_RETURN      
+{p:brcstones.xyz,o:mint,t:RABBIT,a:1000}
+https://mempool.space/tx/50d2996ee69b1ecba16b26c34cbb712ea21f23832b178445262f73073b217a92",[],dea7384ecbfa99aae25272e8df4e2e2d99ee941ad8f80cad689443eae2ef8f9ce4c4701726ee3552450708575dc48ea228b8948626842d6b2fe2b4c671b2b908,,2025-08-15 14:17:45+00:00,"NostrEvent(3ea80281ebd5bd7507a567bfcdf64d8290b9febcbc62b21d96c93bf4492cf6b6,7d4a4e87f28e0e3581d4aa923494dfb5bb428abdac20db79560e2bdec853bba8,1755267429,1,List(),New OP_RETURN      
+{p:brcstones.xyz,o:mint,t:RABBIT,a:1000}
+https://mempool.space/tx/50d2996ee69b1ecba16b26c34cbb712ea21f23832b178445262f73073b217a92,dea7384ecbfa99aae25272e8df4e2e2d99ee941ad8f80cad689443eae2ef8f9ce4c4701726ee3552450708575dc48ea228b8948626842d6b2fe2b4c671b2b908)"
+b39268b74fbbd3760536f3f719a78b9dc8d5d8049e036fa759f891a235fb49f7,93c6ab5c6fddad18d89cdbb17291faccc25b20052b2da2e4284ef73b77e0090f,2025-08-15 14:17:07+00:00,1,GE krubb 😁,"['e,13947f5fc0cc94455f8016006e1fb5d2a7a214f76d4fbfcae2d27ef6fc30b2e8,,root'
+ 'e,23779683d85a6849c84ba2eca8e08ff111d04768ecf51e7ac42bf9dc39183cfb,,reply'
+ 'p,cc2783215f21a578e492ac0cf31e5038be7a9f7b8b8d696ac753c48bcd6074a5'
+ 'p,93c6ab5c6fddad18d89cdbb17291faccc25b20052b2da2e4284ef73b77e0090f']",4450a7775d2031db2672b2c56adf5669e8c0de1b15d075ce87eff7bcadb751b9a9b04c2a7b780659d9607d1fa7b673643d87ae337e4848fc83841a0a82fd2558,,2025-08-15 14:17:45+00:00,"NostrEvent(b39268b74fbbd3760536f3f719a78b9dc8d5d8049e036fa759f891a235fb49f7,93c6ab5c6fddad18d89cdbb17291faccc25b20052b2da2e4284ef73b77e0090f,1755267427,1,List(List(e, 13947f5fc0cc94455f8016006e1fb5d2a7a214f76d4fbfcae2d27ef6fc30b2e8, , root), List(e, 23779683d85a6849c84ba2eca8e08ff111d04768ecf51e7ac42bf9dc39183cfb, , reply), List(p, cc2783215f21a578e492ac0cf31e5038be7a9f7b8b8d696ac753c48bcd6074a5), List(p, 93c6ab5c6fddad18d89cdbb17291faccc25b20052b2da2e4284ef73b77e0090f)),GE krubb 😁,4450a7775d2031db2672b2c56adf5669e8c0de1b15d075ce87eff7bcadb751b9a9b04c2a7b780659d9607d1fa7b673643d87ae337e4848fc83841a0a82fd2558)"
+db8711c00ec518e22ce80082ed8acba60f8c146ba4d65798a4f933c296d4db2f,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,2025-08-15 14:17:06+00:00,1,"Timmar kvar till mötet i Alaska – Trump och Putin på väg
+
+Båda ledarna har påbörjat sin resa mot Alaska. För Donald Trump finns ett tydligt mål med kvällens möte.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/mPJ42L/trump-pa-vag?utm_medium=rss","['t,news' 't,newsbot' 't,rss' 't,aftonbladet' 't,sweden']",40e6c4b324d18986e9a7eeb4428c9b1429e5cb44e5d1b18517ec668037e3799fb87dbfe535bd108d6b1c229dc59eca8e7694610c558ac04ca8eff7f0cf9fae13,,2025-08-15 14:17:45+00:00,"NostrEvent(db8711c00ec518e22ce80082ed8acba60f8c146ba4d65798a4f933c296d4db2f,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,1755267426,1,List(List(t, news), List(t, newsbot), List(t, rss), List(t, aftonbladet), List(t, sweden)),Timmar kvar till mötet i Alaska – Trump och Putin på väg
+
+Båda ledarna har påbörjat sin resa mot Alaska. För Donald Trump finns ett tydligt mål med kvällens möte.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/mPJ42L/trump-pa-vag?utm_medium=rss,40e6c4b324d18986e9a7eeb4428c9b1429e5cb44e5d1b18517ec668037e3799fb87dbfe535bd108d6b1c229dc59eca8e7694610c558ac04ca8eff7f0cf9fae13)"
+36c29a4a520ef9a8cbb3a087fa73193eec4b10f842b06e7e97f0f455cdc7ee17,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,2025-08-15 14:17:06+00:00,1,"Man död efter singelolycka – två svårt skadade
+
+En man i 30-årsåldern har avlidit efter en olycka i Arvidsjaur kommun, rapporterar lokala medier.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/LMKxzR/man-dod-efter-singelolycka-tva-svart-skadade?utm_medium=rss","['t,news' 't,newsbot' 't,rss' 't,aftonbladet' 't,sweden']",8366d8646bd255eabe49360244a7563f2daa7b6c6cbf59b99015589f705c6cb3f379e677a97103677ca0a672852139955175440e641484b71d97d64a926e25dd,,2025-08-15 14:17:45+00:00,"NostrEvent(36c29a4a520ef9a8cbb3a087fa73193eec4b10f842b06e7e97f0f455cdc7ee17,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,1755267426,1,List(List(t, news), List(t, newsbot), List(t, rss), List(t, aftonbladet), List(t, sweden)),Man död efter singelolycka – två svårt skadade
+
+En man i 30-årsåldern har avlidit efter en olycka i Arvidsjaur kommun, rapporterar lokala medier.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/LMKxzR/man-dod-efter-singelolycka-tva-svart-skadade?utm_medium=rss,8366d8646bd255eabe49360244a7563f2daa7b6c6cbf59b99015589f705c6cb3f379e677a97103677ca0a672852139955175440e641484b71d97d64a926e25dd)"
+9dbc3b767006702b3fb821317245fb2402f5c7176dc9e0c7c84ded9486b2c958,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,2025-08-15 14:17:05+00:00,1,"”Bönen tog precis slut när vi hörde folk skrika”
+
+Mot slutet av fredagsbönen utbröt kaos vid moskén i Örebro. Vittnen från platsen berättar att de hört flera höga smällar…
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/wgWQBn/vivalla-mosken-i-orebro-vittnen-berattar-om-kaoset-vid-skjutningen?utm_medium=rss","['t,news' 't,newsbot' 't,rss' 't,aftonbladet' 't,sweden']",29d6664c839cbcc1e828d91b8a25a32da373d37940f6c74a32c88ee42288f26de6042e617ec023b89c350c92f4bd01c4b83ecff2d82e0f365da6c5b632849d0e,,2025-08-15 14:17:45+00:00,"NostrEvent(9dbc3b767006702b3fb821317245fb2402f5c7176dc9e0c7c84ded9486b2c958,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,1755267425,1,List(List(t, news), List(t, newsbot), List(t, rss), List(t, aftonbladet), List(t, sweden)),”Bönen tog precis slut när vi hörde folk skrika”
+
+Mot slutet av fredagsbönen utbröt kaos vid moskén i Örebro. Vittnen från platsen berättar att de hört flera höga smällar…
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/wgWQBn/vivalla-mosken-i-orebro-vittnen-berattar-om-kaoset-vid-skjutningen?utm_medium=rss,29d6664c839cbcc1e828d91b8a25a32da373d37940f6c74a32c88ee42288f26de6042e617ec023b89c350c92f4bd01c4b83ecff2d82e0f365da6c5b632849d0e)"
+96d14fbab71a8231823f6d2632486a858cd8b72dd496c6c65766aef3585aa773,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,2025-08-15 14:17:03+00:00,1,"Lidl återkallar schnitzel – hittat salmonella
+
+Lidl återkallar ”Kycklingschnitzel XXL” av varumärket Culinea efter larm om att salmonella har hittats i ett begränsat…
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/xmnvKX/lidl-aterkallar-schnitzel-hittat-salmonella?utm_medium=rss","['t,news' 't,newsbot' 't,rss' 't,aftonbladet' 't,sweden']",02f42f65f5b5499f24172afb52d55d2eabf0cebc154fd5c5b59bc29486c9a1e64eadf1d3b970931923754e365e0f5c5f067ae99082a5b43013e9d70b6588a055,,2025-08-15 14:17:45+00:00,"NostrEvent(96d14fbab71a8231823f6d2632486a858cd8b72dd496c6c65766aef3585aa773,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,1755267423,1,List(List(t, news), List(t, newsbot), List(t, rss), List(t, aftonbladet), List(t, sweden)),Lidl återkallar schnitzel – hittat salmonella
+
+Lidl återkallar ”Kycklingschnitzel XXL” av varumärket Culinea efter larm om att salmonella har hittats i ett begränsat…
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/xmnvKX/lidl-aterkallar-schnitzel-hittat-salmonella?utm_medium=rss,02f42f65f5b5499f24172afb52d55d2eabf0cebc154fd5c5b59bc29486c9a1e64eadf1d3b970931923754e365e0f5c5f067ae99082a5b43013e9d70b6588a055)"
+099a4ee6a507b3bb1b688db97f43e0f93b5e13c38045b9b489e38e2022e41a9e,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,2025-08-15 14:17:02+00:00,1,"Ung man död i olycka med sexhjuling
+
+En man i 25-årsåldern har omkommit i en olycka med en sexhjuling i Hemavan i Västerbottensfjällen.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/8q2k3G/ung-man-dod-i-olycka-med-sexhjuling?utm_medium=rss","['t,news' 't,newsbot' 't,rss' 't,aftonbladet' 't,sweden']",622f4736b7e5cffcf8109493237d5816a0fc8dfcee9fe302a2adb11605829ad6954938bbf707a32650f8dd712d64ab45ce42f8d7b77bf98ea7651343042485f8,,2025-08-15 14:17:45+00:00,"NostrEvent(099a4ee6a507b3bb1b688db97f43e0f93b5e13c38045b9b489e38e2022e41a9e,0f22be65670a1d631b165870db36958074fef292d7bc6ff1f3179f18b4b0c03d,1755267422,1,List(List(t, news), List(t, newsbot), List(t, rss), List(t, aftonbladet), List(t, sweden)),Ung man död i olycka med sexhjuling
+
+En man i 25-årsåldern har omkommit i en olycka med en sexhjuling i Hemavan i Västerbottensfjällen.
+
+Läs mer: https://www.aftonbladet.se/nyheter/a/8q2k3G/ung-man-dod-i-olycka-med-sexhjuling?utm_medium=rss,622f4736b7e5cffcf8109493237d5816a0fc8dfcee9fe302a2adb11605829ad6954938bbf707a32650f8dd712d64ab45ce42f8d7b77bf98ea7651343042485f8)"
+1cf8bb317bc21609e23cba563fd8b2366a68a360b1bedcfba9f9647368429375,66fd9c5c022bbe5b883b86e8a550c7d9c90d28fa244754c4f732e6dfe91fcb58,2025-08-15 14:17:02+00:00,1,Sometimes home is a or more humans. ,"['e,42e370c6340c740c58e72da119efdddc3233af0d09c269c69d475ba4e81d4704,,root'
+ 'p,d679b0f4c94843077301c920480c9d2f2d12c9fa6d10352e134eb1c08229ac9a,,mention']",7fc31e8c9b93adc7e1a12a2a15a4452f164d72ccb79fda3c71143af76c88d8635041aeb92c80ab2b9de199ff4915152365a3bbd8347919b2e74d6242fd20d9c9,,2025-08-15 14:17:45+00:00,"NostrEvent(1cf8bb317bc21609e23cba563fd8b2366a68a360b1bedcfba9f9647368429375,66fd9c5c022bbe5b883b86e8a550c7d9c90d28fa244754c4f732e6dfe91fcb58,1755267422,1,List(List(e, 42e370c6340c740c58e72da119efdddc3233af0d09c269c69d475ba4e81d4704, , root), List(p, d679b0f4c94843077301c920480c9d2f2d12c9fa6d10352e134eb1c08229ac9a, , mention)),Sometimes home is a or more humans. ,7fc31e8c9b93adc7e1a12a2a15a4452f164d72ccb79fda3c71143af76c88d8635041aeb92c80ab2b9de199ff4915152365a3bbd8347919b2e74d6242fd20d9c9)"
+1794fff6a4de8fdce71c3dd86602ba1840e4f18c4d1f75e53f397eaf5291a60d,45f195cffcb8c9724efc248f0507a2fb65b579dfabe7cd35398598163cab7627,2025-08-15 14:17:01+00:00,1,GM to you and Mosha ☀️🫡,"['e,aa682136685bca513066e98182595066f6184fd8d3173ead7dcbbb92e273f4f1,wss://nostr21.com,root'
+ 'p,deab79dafa1c2be4b4a6d3aca1357b6caa0b744bf46ad529a5ae464288579e68,,mention']",daafa26232a97ee6723df344d6ab4d54428b9a75a5328be86cb840cea913866efbb6cc156e4685acbf4cbe81c829c1646a3ea15db1fe76d2cab75e6b5f348702,,2025-08-15 14:17:45+00:00,"NostrEvent(1794fff6a4de8fdce71c3dd86602ba1840e4f18c4d1f75e53f397eaf5291a60d,45f195cffcb8c9724efc248f0507a2fb65b579dfabe7cd35398598163cab7627,1755267421,1,List(List(e, aa682136685bca513066e98182595066f6184fd8d3173ead7dcbbb92e273f4f1, wss://nostr21.com, root), List(p, deab79dafa1c2be4b4a6d3aca1357b6caa0b744bf46ad529a5ae464288579e68, , mention)),GM to you and Mosha ☀️🫡,daafa26232a97ee6723df344d6ab4d54428b9a75a5328be86cb840cea913866efbb6cc156e4685acbf4cbe81c829c1646a3ea15db1fe76d2cab75e6b5f348702)"
