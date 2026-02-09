@@ -108,6 +108,11 @@ pip install -e ".[notebook]"
 pip install -e ".[all]"
 ```
 
+For commits that are bumping the release version please use as a prefix of your commit message:
+    fix: 
+    feat: 
+    BREAKING CHANGE:
+
 Format and lint code:
 ```bash
 ruff check --fix .

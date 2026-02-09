@@ -10,10 +10,12 @@ variables:
   PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
 
 cache:
+  key: "${CI_JOB_NAME}"
   paths:
     - .cache/pip
 
 .python_setup: &python_setup
+  image: python:3.14.2
   before_script:
     - python -m pip install --upgrade pip setuptools wheel build
 
@@ -29,7 +31,6 @@ lint:
     - branches
     - merge_requests
 
-# Test stage - runs pytest
 test:
   <<: *python_setup
   stage: test
@@ -37,11 +38,11 @@ test:
   script:
     - pip install -e ".[dev]"
     - pytest tests/utils/*Test.py --maxfail=1 --disable-warnings -q
+  coverage: '/(?i)total.*? (100(?:\.0+)?\%|[1-9]?\d(?:\.\d+)?\%)$/'
   only:
     - branches
     - merge_requests
 
-# Actually bump version and create tag (manual trigger for safety)
 release:
   stage: release
   image: python:3.14.2
@@ -65,11 +66,9 @@ release:
   after_script:
     - echo "Version bump complete! Tag created and pushed."
 
-# Build the package (runs after release or on tags)
 build:
   <<: *python_setup
   stage: build
-  image: python:3.14.2
   script:
     - pip install -e .
     - python -m build
@@ -82,11 +81,9 @@ build:
     - tags
     - main
 
-# Publish to GitLab Package Registry (automatic on tags)
 publish:
   <<: *python_setup
   stage: publish
-  image: python:3.14.2
   script:
     - pip install --upgrade twine
     - |
@@ -99,17 +96,18 @@ publish:
       username = gitlab-ci-token
       password = ${CI_JOB_TOKEN}
       EOF
-    - twine upload --repository gitlab dist/* --verbose
+    - twine upload --repository gitlab dist/* -skip-existing --verbose
+
   dependencies:
     - build
   only:
-    - tags  # !!!! Only publish when there's a new tag (created by semantic-release)
+    - tags
 
 renovate:
   image: renovate/renovate:latest
   variables:
     RENOVATE_PLATFORM: gitlab
-    RENOVATE_ENDPOINT: https://gitlab.com/api/v4  # or your self-hosted URL
+    RENOVATE_ENDPOINT: https://gitlab.com/api/v4
     LOG_LEVEL: debug
   script:
     - renovate --token=$RENOVATE_TOKEN $CI_PROJECT_PATH
@@ -121,3 +119,6 @@ workflow:
     - if: $CI_COMMIT_MESSAGE =~ /chore\(release\)/
       when: never
     - when: always
+
+default:
+  timeout: 10m
