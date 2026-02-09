@@ -134,3 +134,5 @@ commit_message = "chore(release): {version}"
 
 [tool.semantic_release.remote]
 type = "gitlab"
+domain = "gitlab.com"
+token = { env = "GITLAB_RELEASE_TOKEN" }

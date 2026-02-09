@@ -115,3 +115,9 @@ renovate:
     - renovate --token=$RENOVATE_TOKEN $CI_PROJECT_PATH
   only:
     - schedules
+
+workflow:
+  rules:
+    - if: $CI_COMMIT_MESSAGE =~ /chore\(release\)/
+      when: never
+    - when: always
