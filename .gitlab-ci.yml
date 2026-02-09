@@ -79,7 +79,6 @@ build:
     expire_in: 1 week
   only:
     - tags
-    - main
 
 publish:
   <<: *python_setup
@@ -96,7 +95,7 @@ publish:
       username = gitlab-ci-token
       password = ${CI_JOB_TOKEN}
       EOF
-    - twine upload --repository gitlab dist/* -skip-existing --verbose
+    - twine upload --repository gitlab dist/* --verbose
 
   dependencies:
     - build
